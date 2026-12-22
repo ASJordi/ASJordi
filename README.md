@@ -111,10 +111,10 @@
 <h2 align="center">📊 Recent Activity</h2>
 
 <!--RECENT_ACTIVITY:start-->
-1. ✔️ Closed issue [#3318](https://github.com/ASJordi/website-activity-status/issues/3318) in [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
-2. ⭐ Starred [sparksuite/simple-html-invoice-template](https://github.com/sparksuite/simple-html-invoice-template)<br>
-3. ⬆️ Pushed undefined commit(s) to [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
-4. ⬆️ Pushed undefined commit(s) to [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
+1. ❗️ Opened issue [#3325](https://github.com/ASJordi/website-activity-status/issues/3325) in [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
+2. ⬆️ Pushed undefined commit(s) to [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
+3. ✔️ Closed issue [#3318](https://github.com/ASJordi/website-activity-status/issues/3318) in [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
+4. ⭐ Starred [sparksuite/simple-html-invoice-template](https://github.com/sparksuite/simple-html-invoice-template)<br>
 5. ⬆️ Pushed undefined commit(s) to [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
 <!--RECENT_ACTIVITY:end-->
 
