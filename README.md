@@ -112,10 +112,10 @@
 
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
-2. 💬 Commented on [#3329](https://github.com/ASJordi/website-activity-status/issues/3329#issuecomment-8109599259) in [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
-3. ✔️ Closed issue [#3329](https://github.com/ASJordi/website-activity-status/issues/3329) in [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
-4. ❗️ Opened issue [#3329](https://github.com/ASJordi/website-activity-status/issues/3329) in [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
-5. ⬆️ Pushed undefined commit(s) to [ASJordi/personal-website](https://github.com/ASJordi/personal-website)<br>
+2. ⬆️ Pushed undefined commit(s) to [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
+3. ⬆️ Pushed undefined commit(s) to [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
+4. 💬 Commented on [#3329](https://github.com/ASJordi/website-activity-status/issues/3329#issuecomment-8109599259) in [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
+5. ✔️ Closed issue [#3329](https://github.com/ASJordi/website-activity-status/issues/3329) in [ASJordi/website-activity-status](https://github.com/ASJordi/website-activity-status)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <br>
